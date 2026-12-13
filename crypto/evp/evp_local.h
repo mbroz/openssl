@@ -381,6 +381,7 @@ EVP_MAC *evp_mac_fetch_from_prov(OSSL_PROVIDER *prov,
 /* Internal structure constructors for fetched methods */
 EVP_MD *evp_md_new(void);
 EVP_CIPHER *evp_cipher_new(void);
+int evp_cipher_max_update_output(const EVP_CIPHER *cipher, size_t inl, size_t *outsize);
 
 int evp_cipher_get_asn1_aead_params(EVP_CIPHER_CTX *c, ASN1_TYPE *type,
     evp_cipher_aead_asn1_params *asn1_params);
